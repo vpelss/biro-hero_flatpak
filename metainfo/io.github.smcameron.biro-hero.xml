@@ -2,7 +2,7 @@
   <id>io.github.smcameron.biro-hero</id>
 
   <name>Biro Hero</name>
-  <summary>Army men gaqme on paper</summary>
+  <summary>Army men game on paper</summary>
 
   <url type="homepage">https://smcameron.github.io/biro-hero</url>
 
@@ -17,26 +17,24 @@
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-2.0-or-later</project_license>
   <releases>
-  <release version="1.1.1" date="2026-08-09" type="stable"/>
+  <release version="1" date="2026-08-09" type="stable"/>
   </releases>
   <description>
     <p>
-      Space Nerds In Space is an open source (GPLv2) cooperative multiplayer starship simulator for linux. So go out and get together with a crew of your linux-nerd friends and their computers in a room with a projector or TV, and go forth and explore the galaxy.
+      This is just a little game put together for a game jam.
     </p>
     <p>
-    Space Nerds In Space allows you to man the various bridge controls of a starship. You can play Space Nerds In Space alone or with friends, but you really need a crew of 2 or more players to master a starship.
+    It's meant to be rendered along the lines of what a kid would draw in his notebook with a ball point pen. There's a big underground bunker system with little guys running around doing battle.
       </p>
     <p>
-      Various stations are Captain (Main Screen), Helms, Weapons, Communications, Science/Scanning, and Engineering/Repair.
+      Arrow keys to move, space to jump, Z to fire, X for grenades.
     </p>
     <p>
-      Note that unlike many other fine bridge simulators, Space Nerds In Space is fully 3D.
+     https://github.com/smcameron/biro-hero
     </p>
-    <p>Space Nerds In Space also has an option where someone can take the role of dungeon master and modify the game universe in progress.</p>
-    <p>There are warp gates, nebula that block sensors and allow you to hide, mining, courier missions, and of course many hostiles. Creating your own scriptable missions in lua is possible and encouraged. And much, much more.</p>
   </description>
 
-  <launchable type="desktop-id">io.github.smcameron.space-nerds-in-space.desktop</launchable>
+  <launchable type="desktop-id">io.github.smcameron.biro-hero</launchable>
 
   <screenshots>
     <screenshot type="default">
