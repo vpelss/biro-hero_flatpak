@@ -1,11 +1,3 @@
-commit 67aae9f2afe6c2cfc0b84c132ac321b955ec6845
-Author: Stephen M. Cameron <stephenmcameron@gmail.com>
-Date:   Wed Aug 12 13:34:38 2026 -0400
-
-    Do not implement home made strlcpy()
-    
-    Signed-off-by: Stephen M. Cameron <stephenmcameron@gmail.com>
-
 diff --git a/Makefile b/Makefile
 index 502dffa..1f7a884 100644
 --- a/Makefile
